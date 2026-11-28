@@ -1,12 +1,12 @@
 # WiBiz (Work Integration for Business)
 
-WiBiz ([wibiz.ai](https://wibiz.ai)) is the operating layer for small and medium businesses. It connects customer enquiries, bookings, payment links, a CRM pipeline, and automated follow-up into one connected workspace delivered on subscription. Capabilities, channels, and client-facing branding options vary by plan and market, as set out in the published pricing and client terms.
+WiBiz ([wibiz.ai](https://wibiz.ai)) is the operating layer for small and medium businesses. It connects customer enquiries, bookings, payment links, a CRM pipeline, and automated follow-up into one connected workspace delivered on subscription. Capabilities and channels vary by plan and market, as set out on the published pricing page.
 
 ## What WiBiz Connects
 
 - **Omnichannel customer communications**: WhatsApp, web chat, voice, and social messaging in one unified inbox (available channels depend on plan and market).
 - **Bookings and scheduling**: Automated appointment booking, confirmations, and reminders (Standard and above).
-- **Payments and invoicing**: Payment links, deposits, and subscription billing (Standard and above).
+- **Payments and invoicing**: Payment links with automatic receipts (Standard and above).
 - **CRM pipeline and follow-up**: Structured lead tracking and automated multi-step follow-up (Standard and above).
 
 ## Plans and Pricing (USD)
