@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0",
+  "product": "-github",
+  "repository": "Wibiz-AI/.github",
+  "canonical_home": "home_pending",
+  "release_version": "unverified",
+  "source_commit": "2337270cd5316bc514162deec10b8271e490e540",
+  "documents": [
+    {
+      "family": "directory_guide",
+      "path": "docs/INTERNAL_WiBiz__github_Directory_Guide_v1.0_2026-12-15.md",
+      "audience": "internal",
+      "status": "draft",
+      "document_version": "v1.0",
+      "source_sha256": "c3f6ca721e8045f117c8341cef7d3e301da762e02663d85494bfbf548cbf724a"
+    },
+    {
+      "family": "user_manual",
+      "path": "docs/INTERNAL_WiBiz__github_User_Manual_v1.0_2026-12-15.md",
+      "audience": "internal",
+      "status": "draft",
+      "document_version": "v1.0",
+      "source_sha256": "8bd81779ef92829dc795133c1c7af26833c5cb1222ca892e4754bb204b5e7ec0"
+    },
+    {
+      "family": "technical_specification",
+      "path": "docs/INTERNAL_WiBiz__github_Technical_Specification_v1.0_2026-12-15.md",
+      "audience": "internal",
+      "status": "draft",
+      "document_version": "v1.0",
+      "source_sha256": "1d4da04a8b0e8774ee849ca2709b048342f5bff868a69e91d4f4588fdba161ae"
+    },
+    {
+      "family": "operations_runbook",
+      "path": "docs/INTERNAL_WiBiz__github_Operations_Runbook_v1.0_2026-12-15.md",
+      "audience": "internal",
+      "status": "draft",
+      "document_version": "v1.0",
+      "source_sha256": "48689d3b86dc7fdc89033192275a6e74536a164f75d26389d974f2eb69ef9573"
+    },
+    {
+      "family": "changelog",
+      "path": "docs/INTERNAL_WiBiz__github_Change_Log_v1.0_2026-12-15.md",
+      "audience": "internal",
+      "status": "draft",
+      "document_version": "v1.0",
+      "source_sha256": "919ef63465213946d889e033c3da61a4954b636730cc9ac89baf798f85e29d7f"
+    }
+  ],
+  "exceptions": []
+}
